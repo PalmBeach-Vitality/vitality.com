@@ -1,0 +1,9 @@
+---
+description: Load the best-matching skill before starting each task; use none if no skill clearly matches
+alwaysApply: true
+---
+
+# Skill-first
+
+Before starting work on each prompt, check which available skill best fits the task and load it.
+If no skill clearly matches, use none.
